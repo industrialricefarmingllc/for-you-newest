@@ -2,7 +2,7 @@
 // @name         "For you" feed sorted by newest.
 // @namespace    xyfy-newest-first
 // @version      2.1.0
-// @description  Sorts your "for you feed" by newest. (Also preloads the first 6 pages to ensure it gets most of the posts)
+// @description  Sorts your "for you feed" by newest. (Also preloads the first 3 pages to ensure it gets most of the posts)
 // @author       @nicerice / @industrialricefarmingllc
 // @match        https://x.com/*
 // @match        https://twitter.com/*
@@ -21,10 +21,9 @@ function xyfyBootstrap() {
   // Config
   // ---------------------------------------------------------------------------
   const CONFIG = {
-    // Extra pages fetched after the first For you page. 6 => 7 pages total
-    // (~240-260 posts). Raise it for deeper preloads; lower it if you want a
-    // faster initial render (e.g. 2 => 3 pages).
-    extraPages: 6,
+    // Extra pages fetched after the first For you page. 2 => 3 pages total
+    // (~100-110 posts). Raise it for deeper preloads; lower it for a faster start.
+    extraPages: 2,
     // Wall-clock budget for all extra fetches. If X is slow, use what arrived.
     preloadBudgetMs: 8000,
     // Per-request timeout for an extra page.
