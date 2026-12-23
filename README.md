@@ -1,5 +1,5 @@
 Sorts your twitter "for you" feed by newest. Because i like interacting with people<br>
-(also preloads the first 6 pages to ensure it gets most posts)
+(also preloads the first 3 pages to ensure it gets most posts)
 
 ### [install via tampermonkey](https://greasyfork.org/en/scripts/612633-for-you-feed-sorted-by-newest)
 
